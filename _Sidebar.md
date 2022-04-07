@@ -10,5 +10,5 @@
 ## 扩展
 
 - [提交规范]()
-- [版本发布]()
+- [版本发布](https://github.com/virzs/Search-Next/wiki/%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83)
 - [Sentry 配置](https://github.com/virzs/Search-Next/wiki/Sentry-%E9%85%8D%E7%BD%AE)
