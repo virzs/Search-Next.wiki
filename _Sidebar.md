@@ -5,7 +5,7 @@
 
 ## 开发
 
-- [通用组件]()
+- [通用组件](https://github.com/virzs/Search-Next/wiki/%E8%AE%BE%E7%BD%AE%E9%A1%B5%E9%80%9A%E7%94%A8%E7%BB%84%E4%BB%B6)
 
 ## 扩展
 
